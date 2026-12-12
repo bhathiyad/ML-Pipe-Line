@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# MLflow local tracking store (large; regenerate with `python -m src.train`)
+mlruns/
+mlflow.db
+mlartifacts/
+
+# Downloaded dataset copy (re-downloaded automatically)
+data/*.csv
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local run log
+setup_log.txt
+publish_github.bat
